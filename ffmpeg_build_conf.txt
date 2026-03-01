@@ -1,0 +1,27 @@
+./configure \
+  --prefix=/usr/local \
+  --pkg-config-flags="--static" \
+  --extra-ldflags="-static" \
+  --extra-libs="-lpthread -lm" \
+  --enable-gpl \
+  --enable-version3 \
+  --disable-everything \
+  --disable-debug \
+  --disable-doc \
+  --disable-ffplay \
+  --disable-ffprobe \
+  --enable-small \
+  \
+  --enable-protocol=file \
+  \
+  --enable-muxer=mp4,webm,mp3 \
+  --enable-demuxer=mov,matroska,mp3 \
+  \
+  --enable-parser=av1,aac,mpegaudio,opus \
+  \
+  --enable-decoder=av1,aac,libopus,mp3 \
+  --enable-encoder=libaom_av1,aac,libopus,libmp3lame \
+  \
+  --enable-libaom \
+  --enable-libopus \
+  --enable-libmp3lame
